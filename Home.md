@@ -11,3 +11,6 @@ Screenshots:
 Screencasts:
 - [RGR Example](https://github.com/michaelarobertsjr/PPA1/blob/master/RGR_Capture.gif)
 - [Full Program Run](https://github.com/michaelarobertsjr/PPA1/blob/master/PPA1_Total_Program_Run.gif)
+
+Unit Testing and TDD Experience:
+- I believe that unit testing and TDD are valuable tools that modern software developers can use to increase the maintainability of their code.  While it does require a larger time commitment while writing one's code, it leaves the developer with a great asset to keep track of their software, especially when adding new functionality.  I believe that TDD can be useful in larger scale, more professional projects, but only if the development team and management are dedicated to maintaining the test suite as well as the source.
